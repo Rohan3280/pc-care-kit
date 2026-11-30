@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320" role="img" aria-label="Maid Yuzu">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1cf"/><stop offset="1" stop-color="#ffd9a0"/></linearGradient></defs>
+  <rect x="4" y="4" width="232" height="312" rx="28" fill="url(#g)"/>
+  <path transform="translate(30,40) scale(1)" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10 Z" fill="#ffffff"/><path transform="translate(210,60) scale(0.7)" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10 Z" fill="#ffffff"/><path transform="translate(206,270) scale(0.6)" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10 Z" fill="#ffffff"/>
+  <g transform="translate(0,-6) scale(1.0)">
+    <!-- twin tails -->
+    <path d="M58,96 Q10,120 18,200 Q24,236 44,244 Q36,200 52,160 Q60,130 70,112 Z" fill="#f0952a"/>
+    <path d="M182,96 Q230,120 222,200 Q216,236 196,244 Q204,200 188,160 Q180,130 170,112 Z" fill="#f0952a"/>
+    <path d="M48,110 Q46,150 64,168 L176,168 Q194,150 192,110 Q190,46 120,44 Q50,46 48,110 Z" fill="#f0952a"/>
+    <!-- feather duster (behind arm) -->
+    <rect x="186" y="150" width="7" height="110" rx="3" fill="#8b5a3c" transform="rotate(18 190 205)"/>
+    <g fill="#ffe08a" stroke="#f2c14e" stroke-width="2">
+      <ellipse cx="216" cy="140" rx="16" ry="11"/><ellipse cx="204" cy="128" rx="14" ry="10"/>
+      <ellipse cx="226" cy="124" rx="13" ry="10"/><ellipse cx="214" cy="114" rx="12" ry="9"/>
+    </g>
+    <!-- maid dress -->
+    <path d="M78,186 Q120,176 162,186 L186,284 Q120,298 54,284 Z" fill="#2f2b3a"/>
+    <path d="M92,196 Q120,190 148,196 L160,280 Q120,290 80,280 Z" fill="#ffffff"/>
+    <path d="M80,280 Q90,272 100,280 Q110,272 120,280 Q130,272 140,280 Q150,272 160,280" fill="none" stroke="#e9e3ef" stroke-width="3"/>
+    <path d="M100,186 L120,200 L140,186 L132,180 L120,188 L108,180 Z" fill="#ffffff"/>
+    <path d="M112,198 L104,206 L112,210 L120,203 L128,210 L136,206 L128,198 Z" fill="#ff6b6b"/>
+    <circle cx="120" cy="203" r="3.5" fill="#d64545"/>
+    <!-- arms -->
+    <ellipse cx="66" cy="238" rx="13" ry="30" fill="#2f2b3a" transform="rotate(14 66 238)"/>
+    <ellipse cx="174" cy="232" rx="13" ry="30" fill="#2f2b3a" transform="rotate(-30 174 232)"/>
+    <circle cx="60" cy="266" r="10" fill="#ffe6d8"/><circle cx="190" cy="252" r="10" fill="#ffe6d8"/>
+    <!-- head -->
+    
+    <ellipse cx="120" cy="128" rx="59" ry="58" fill="#ffe6d8"/>
+    <ellipse cx="80" cy="150" rx="11" ry="6" fill="#ff8fa8" opacity=".45"/>
+    <ellipse cx="160" cy="150" rx="11" ry="6" fill="#ff8fa8" opacity=".45"/>
+    
+        <ellipse cx="93" cy="132" rx="13" ry="17" fill="#fff"/>
+        <ellipse cx="93" cy="134" rx="11" ry="15" fill="#3fae7a"/>
+        <ellipse cx="93" cy="138" rx="7" ry="8" fill="#1f2a44" opacity=".55"/>
+        <circle cx="89" cy="127" r="4.5" fill="#fff"/>
+        <circle cx="98" cy="140" r="2.2" fill="#fff" opacity=".9"/>
+        <path d="M78,118 Q93,108 108,118" fill="none" stroke="#5a3d4a" stroke-width="3.5" stroke-linecap="round"/><path d="M134,134 Q147,122 160,134" fill="none" stroke="#5a3d4a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M111,156 Q120,170 129,156 Z" fill="#e8667a" stroke="#5a3d4a" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- bangs -->
+    <path d="M54,120 Q56,62 120,60 Q184,62 186,120 Q170,92 152,102 Q146,78 128,96 Q118,74 104,98 Q88,86 80,106 Q66,100 54,120 Z" fill="#ffb547"/>
+    <path d="M58,98 Q48,150 58,176 Q70,150 72,118 Z" fill="#ffb547"/>
+    <path d="M182,98 Q192,150 182,176 Q170,150 168,118 Z" fill="#ffb547"/>
+    <!-- hair ties -->
+    <circle cx="56" cy="104" r="8" fill="#3fae7a"/><circle cx="184" cy="104" r="8" fill="#3fae7a"/>
+    <!-- maid headdress -->
+    <path d="M70,74 Q120,44 170,74 L164,84 Q120,58 76,84 Z" fill="#ffffff" stroke="#e9e3ef" stroke-width="2"/>
+    <path d="M74,76 Q84,62 94,70 Q104,56 114,66 Q120,52 126,66 Q136,56 146,70 Q156,62 166,76" fill="none" stroke="#2f2b3a" stroke-width="3" stroke-linecap="round"/>
+    <!-- citrus slice clip -->
+    <g transform="translate(64,90)">
+      <circle r="9" fill="#ffd166" stroke="#f0952a" stroke-width="2.5"/>
+      <path d="M0,-7 L0,7 M-7,0 L7,0 M-5,-5 L5,5 M-5,5 L5,-5" stroke="#fff6d6" stroke-width="1.6"/>
+    </g>
+  </g>
+  <rect x="40" y="282" width="160" height="28" rx="14" fill="#ffffff" opacity=".92"/>
+  <text x="120" y="301" text-anchor="middle" font-family="Segoe UI, Nunito, Arial Rounded MT Bold, sans-serif" font-size="15" font-weight="700" fill="#c8701c">Maid Yuzu</text>
+</svg>

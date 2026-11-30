@@ -1,0 +1,3 @@
+# Reports and backups contain details about the user's PC. Never commit them.
+reports/
+*.log

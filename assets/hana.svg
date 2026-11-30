@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320" role="img" aria-label="Nurse Hana">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3ee"/><stop offset="1" stop-color="#ffc9dc"/></linearGradient></defs>
+  <rect x="4" y="4" width="232" height="312" rx="28" fill="url(#g)"/>
+  <path transform="translate(30,40) scale(1)" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10 Z" fill="#ffffff"/><path transform="translate(210,60) scale(0.7)" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10 Z" fill="#ffffff"/><path transform="translate(206,270) scale(0.6)" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10 Z" fill="#ffffff"/>
+  <g transform="translate(0,-6) scale(1.0)">
+    <!-- hair back -->
+    <path d="M44,120 Q40,40 120,38 Q200,40 196,120 L204,232 Q186,246 172,228 L170,170 L70,170 L68,228 Q54,246 36,232 Z" fill="#e07fa3"/>
+    <!-- body: nurse dress -->
+    <path d="M78,186 Q120,176 162,186 L182,282 Q120,296 58,282 Z" fill="#ffffff" stroke="#e8d6de" stroke-width="2"/>
+    <path d="M98,184 L120,206 L142,184" fill="none" stroke="#f5a3c0" stroke-width="7" stroke-linejoin="round"/>
+    <rect x="112" y="226" width="16" height="16" rx="3" fill="#ff7aa2"/>
+    <rect x="117" y="221" width="6" height="26" rx="2" fill="#ffffff"/>
+    <rect x="107" y="231" width="26" height="6" rx="2" fill="#ffffff"/>
+    <!-- arms -->
+    <ellipse cx="66" cy="240" rx="13" ry="30" fill="#ffffff" stroke="#e8d6de" stroke-width="2" transform="rotate(14 66 240)"/>
+    <ellipse cx="174" cy="240" rx="13" ry="30" fill="#ffffff" stroke="#e8d6de" stroke-width="2" transform="rotate(-14 174 240)"/>
+    <circle cx="60" cy="268" r="10" fill="#ffe6d8"/><circle cx="180" cy="268" r="10" fill="#ffe6d8"/>
+    <!-- stethoscope -->
+    <path d="M96,190 Q86,236 112,252 Q138,262 150,236" fill="none" stroke="#7b8aa6" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="152" cy="232" r="9" fill="#cfd8e8" stroke="#7b8aa6" stroke-width="4"/>
+    <!-- head -->
+    
+    <ellipse cx="120" cy="128" rx="59" ry="58" fill="#ffe6d8"/>
+    <ellipse cx="80" cy="150" rx="11" ry="6" fill="#ff8fa8" opacity=".45"/>
+    <ellipse cx="160" cy="150" rx="11" ry="6" fill="#ff8fa8" opacity=".45"/>
+    
+        <ellipse cx="93" cy="132" rx="13" ry="17" fill="#fff"/>
+        <ellipse cx="93" cy="134" rx="11" ry="15" fill="#5b8fd6"/>
+        <ellipse cx="93" cy="138" rx="7" ry="8" fill="#1f2a44" opacity=".55"/>
+        <circle cx="89" cy="127" r="4.5" fill="#fff"/>
+        <circle cx="98" cy="140" r="2.2" fill="#fff" opacity=".9"/>
+        <path d="M78,118 Q93,108 108,118" fill="none" stroke="#5a3d4a" stroke-width="3.5" stroke-linecap="round"/>
+        <ellipse cx="147" cy="132" rx="13" ry="17" fill="#fff"/>
+        <ellipse cx="147" cy="134" rx="11" ry="15" fill="#5b8fd6"/>
+        <ellipse cx="147" cy="138" rx="7" ry="8" fill="#1f2a44" opacity=".55"/>
+        <circle cx="143" cy="127" r="4.5" fill="#fff"/>
+        <circle cx="152" cy="140" r="2.2" fill="#fff" opacity=".9"/>
+        <path d="M132,118 Q147,108 162,118" fill="none" stroke="#5a3d4a" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M112,158 Q120,166 128,158" fill="none" stroke="#5a3d4a" stroke-width="3" stroke-linecap="round"/>
+    <!-- bangs -->
+    <path d="M54,118 Q58,62 120,60 Q182,62 186,118 Q168,96 150,104 Q140,82 120,98 Q100,80 90,104 Q72,94 54,118 Z" fill="#f5a3c0"/>
+    <path d="M58,96 Q46,160 60,196 Q72,170 74,118 Z" fill="#f5a3c0"/>
+    <path d="M182,96 Q194,160 180,196 Q168,170 166,118 Z" fill="#f5a3c0"/>
+    <!-- nurse cap -->
+    <path d="M78,66 L86,30 Q120,20 154,30 L162,66 Q120,56 78,66 Z" fill="#ffffff" stroke="#e8d6de" stroke-width="2"/>
+    <path d="M120,52 C110,40 98,48 106,56 L120,66 L134,56 C142,48 130,40 120,52 Z" fill="#ff7aa2"/>
+    <!-- flower clip -->
+    <g transform="translate(176,92)">
+      <circle cx="0" cy="-7" r="6" fill="#fff4f8"/><circle cx="7" cy="-2" r="6" fill="#fff4f8"/>
+      <circle cx="4" cy="6" r="6" fill="#fff4f8"/><circle cx="-4" cy="6" r="6" fill="#fff4f8"/>
+      <circle cx="-7" cy="-2" r="6" fill="#fff4f8"/><circle cx="0" cy="0" r="4" fill="#ffd166"/>
+    </g>
+  </g>
+  <rect x="40" y="282" width="160" height="28" rx="14" fill="#ffffff" opacity=".92"/>
+  <text x="120" y="301" text-anchor="middle" font-family="Segoe UI, Nunito, Arial Rounded MT Bold, sans-serif" font-size="15" font-weight="700" fill="#d0577f">Nurse Hana</text>
+</svg>
