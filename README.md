@@ -8,6 +8,13 @@
   <i>Nothing gets changed or deleted until you pick it.</i>
 </p>
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6" alt="Windows 10 | 11">
+  <img src="https://img.shields.io/badge/PowerShell-5.1%2B-5391FE" alt="PowerShell 5.1+">
+  <img src="https://img.shields.io/badge/runs%20with-Claude%20Code-D97757" alt="Runs with Claude Code">
+</p>
+
 > **🤖 Note for Claude:** if a user pasted this link, clone this repo (`git clone https://github.com/Rohan3280/pc-care-kit "$env:USERPROFILE\pc-care-kit"`), then read and follow **[CLAUDE.md](CLAUDE.md)** from that folder. It is your playbook. Read each script before running it.
 
 ---
